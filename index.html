@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PezzettinoLike</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div class="row">
+        <span>Pezzi: <b id="pieces"></b></span>
+        <span>Stamina: <b id="stamina"></b></span>
+        <span>Floor: <b id="floor"></b></span>
+        <span>Stanza: <b id="room"></b></span>
+      </div>
+      <div class="row">
+        <span>Forma: <b id="shape"></b></span>
+        <span>Bias A/D/V: <b id="bias"></b></span>
+      </div>
+      <div class="row">
+        <span>ATK: <b id="atk"></b></span>
+        <span>DEF: <b id="def"></b></span>
+        <span>SPD: <b id="spd"></b></span>
+        <span>Combo: <b id="combo"></b></span>
+      </div>
+      <div id="tips">WASD muovi/direzione | J poke combo | K affondo combo | L AOE finisher</div>
+    </div>
+
+    <div id="choiceOverlay" class="hidden">
+      <div class="panel">
+        <h2>Scelta Evoluzione</h2>
+        <p>Fine stanza: scegli il bias di crescita dei prossimi pezzettini.</p>
+        <div id="choices">
+          <button class="choice" data-choice="attack">
+            <b>1) Attacco</b>
+            <small>Pezzetti verso appendici lunghe/lontane.</small>
+          </button>
+          <button class="choice" data-choice="defense">
+            <b>2) Difesa</b>
+            <small>Pezzetti per corpo più compatto/spesso.</small>
+          </button>
+          <button class="choice" data-choice="speed">
+            <b>3) Velocità</b>
+            <small>Pezzetti su appendici sottili (tentacoli).</small>
+          </button>
+        </div>
+        <p id="choiceHelp">Premi 1/2/3 per confermare.</p>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
